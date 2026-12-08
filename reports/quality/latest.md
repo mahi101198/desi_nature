@@ -1,6 +1,6 @@
 # Content quality report
 
-Generated 2026-10-21T08:04:33.746Z
+Generated 2026-12-08T11:16:23.428Z
 
 ## Data files
 
